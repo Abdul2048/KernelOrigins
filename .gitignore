@@ -1,0 +1,32 @@
+# CMake / Visual Studio build
+build/
+out/
+cmake-build-*/
+CMakeUserPresets.json
+
+# Compiled objects
+*.obj
+*.o
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.dll
+*.so
+*.dylib
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors / OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
