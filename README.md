@@ -1,6 +1,6 @@
 # KernelOrigins
 
-Undergrad-style project: write simple CPU kernels, swap them into an ONNX model, run bert-tiny.
+Write simple CPU kernels, swap them into an ONNX model, and run bert-tiny.
 
 - Each kernel is one C++ file (`Add`, `MatMul`)
 - Each rewrite is one short Python script
