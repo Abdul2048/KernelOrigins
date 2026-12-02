@@ -23,6 +23,16 @@ cmake --build build --config Release
 
 Headers live in `third_party/onnxruntime/include` (ONNX Runtime 1.25).
 
+## Download the model
+
+ONNX weights are not in the repo.
+
+```text
+python example/download_models.py
+```
+
+That writes `example/models/bert_tiny_static.onnx` (batch 1, sequence 128).
+
 ## Rewrite and run
 
 ```text

@@ -15,6 +15,9 @@ CMakeUserPresets.json
 *.so
 *.dylib
 
+# Models (download with example/download_models.py)
+*.onnx
+
 # Python
 __pycache__/
 *.py[cod]
